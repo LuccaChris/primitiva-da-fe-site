@@ -1,17 +1,16 @@
 {
   "files": {
-    "main.css": "/primitiva-da-fe-site/static/css/main.57eee409.css",
-    "main.js": "/primitiva-da-fe-site/static/js/main.e0dc5e9a.js",
+    "main.css": "/primitiva-da-fe-site/static/css/main.80e070cd.css",
+    "main.js": "/primitiva-da-fe-site/static/js/main.e4e0350d.js",
     "static/js/206.ea463541.chunk.js": "/primitiva-da-fe-site/static/js/206.ea463541.chunk.js",
-    "static/media/Logo.svg": "/primitiva-da-fe-site/static/media/Logo.92980e03e28d59816b9c4fcf51c2ebf8.svg",
-    "static/media/Pastor.png": "/primitiva-da-fe-site/static/media/Pastor.b8eb3cccc4b5424af767.png",
-    "static/media/Banner.png": "/primitiva-da-fe-site/static/media/Banner.e4b83089916116f843a9.png",
-    "static/media/FotoGrupo.png": "/primitiva-da-fe-site/static/media/FotoGrupo.53fb4df0eeb90a56a235.png",
-    "static/media/GrandeTemplo.png": "/primitiva-da-fe-site/static/media/GrandeTemplo.bd895f70ef6ba2d47feb.png",
+    "static/media/comunidade.webp": "/primitiva-da-fe-site/static/media/comunidade.a7405ce446254ad82ae7.webp",
+    "static/media/pastor.webp": "/primitiva-da-fe-site/static/media/pastor.507c717608d66e797215.webp",
+    "static/media/templo.webp": "/primitiva-da-fe-site/static/media/templo.137726f80e6a09a9c5c0.webp",
+    "static/media/marca.webp": "/primitiva-da-fe-site/static/media/marca.554e5e3741f28407de98.webp",
     "index.html": "/primitiva-da-fe-site/index.html"
   },
   "entrypoints": [
-    "static/css/main.57eee409.css",
-    "static/js/main.e0dc5e9a.js"
+    "static/css/main.80e070cd.css",
+    "static/js/main.e4e0350d.js"
   ]
 }
