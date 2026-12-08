@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/primitiva-da-fe-site/static/css/main.1a82c19c.css",
-    "main.js": "/primitiva-da-fe-site/static/js/main.00e1d63b.js",
+    "main.css": "/primitiva-da-fe-site/static/css/main.8e8874f8.css",
+    "main.js": "/primitiva-da-fe-site/static/js/main.01c8606e.js",
     "static/js/206.ea463541.chunk.js": "/primitiva-da-fe-site/static/js/206.ea463541.chunk.js",
     "static/media/comunidade.webp": "/primitiva-da-fe-site/static/media/comunidade.a7405ce446254ad82ae7.webp",
     "static/media/pastor.webp": "/primitiva-da-fe-site/static/media/pastor.507c717608d66e797215.webp",
@@ -10,7 +10,7 @@
     "index.html": "/primitiva-da-fe-site/index.html"
   },
   "entrypoints": [
-    "static/css/main.1a82c19c.css",
-    "static/js/main.00e1d63b.js"
+    "static/css/main.8e8874f8.css",
+    "static/js/main.01c8606e.js"
   ]
 }
