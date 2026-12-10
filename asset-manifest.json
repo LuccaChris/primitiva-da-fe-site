@@ -1,17 +1,18 @@
 {
   "files": {
-    "main.css": "/primitiva-da-fe-site/static/css/main.7b7ddb97.css",
-    "main.js": "/primitiva-da-fe-site/static/js/main.d925f945.js",
+    "main.css": "/primitiva-da-fe-site/static/css/main.793ac36d.css",
+    "main.js": "/primitiva-da-fe-site/static/js/main.63b2dde0.js",
     "static/js/206.ea463541.chunk.js": "/primitiva-da-fe-site/static/js/206.ea463541.chunk.js",
+    "static/media/ippf-globo-assinatura.webp": "/primitiva-da-fe-site/static/media/ippf-globo-assinatura.09287d77a14d92e22dd4.webp",
     "static/media/comunidade.webp": "/primitiva-da-fe-site/static/media/comunidade.a7405ce446254ad82ae7.webp",
     "static/media/pastor.webp": "/primitiva-da-fe-site/static/media/pastor.507c717608d66e797215.webp",
     "static/media/templo.webp": "/primitiva-da-fe-site/static/media/templo.137726f80e6a09a9c5c0.webp",
     "static/media/manrope-latin.woff2": "/primitiva-da-fe-site/static/media/manrope-latin.c5d858e9b56ba827c16c.woff2",
-    "static/media/marca.webp": "/primitiva-da-fe-site/static/media/marca.554e5e3741f28407de98.webp",
+    "static/media/ippf-globo-compacto.webp": "/primitiva-da-fe-site/static/media/ippf-globo-compacto.e9521bbdfc6fe64b89f1.webp",
     "index.html": "/primitiva-da-fe-site/index.html"
   },
   "entrypoints": [
-    "static/css/main.7b7ddb97.css",
-    "static/js/main.d925f945.js"
+    "static/css/main.793ac36d.css",
+    "static/js/main.63b2dde0.js"
   ]
 }
